@@ -1,16 +1,69 @@
-# React + Vite
+# React Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern password generator built with React and Vite. It allows users to generate strong and customizable passwords based on selected options.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Generate secure random passwords
+- Choose password length
+- Include or exclude numbers
+- Include or exclude special characters
+- One-click copy to clipboard
+- Fast and responsive interface
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- CSS
 
-## Expanding the Oxlint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Clone the repository:
+
+```bash
+git clone https://github.com/rehan-pande/react-password-generator.git
+```
+
+Go to the project folder:
+
+```bash
+cd react-password-generator
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```
+src/
+├── App.jsx
+├── App.css
+├── main.jsx
+├── index.css
+├── assets/
+```
+
+## Future Improvements
+
+- Password strength indicator
+- Password history
+- Dark/Light theme
+- Export password feature
+
+## Author
+
+**Rehan Pande**
+
+GitHub: https://github.com/rehan-pande
